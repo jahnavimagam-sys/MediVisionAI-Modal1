@@ -1,0 +1,22 @@
+fastapi>=0.115.0
+uvicorn[standard]>=0.30.0
+pydantic>=2.10.0
+pydantic-settings>=2.7.0
+email-validator>=2.2.0
+sqlalchemy>=2.0.0
+python-jose[cryptography]>=3.3.0
+passlib[bcrypt]>=1.7.4
+bcrypt>=4.2.0
+python-multipart>=0.0.12
+pillow>=10.4.0
+numpy>=2.0.0
+reportlab>=4.2.0
+google-genai>=0.1.0
+pytest>=8.3.0
+httpx>=0.27.0
+# Optional Deep Learning & Medical Imaging Backbones (auto-detected at runtime):
+# pip install torch torchvision torchxrayvision opencv-python-headless
+# Optional GCP Cloud Storage:
+# pip install google-cloud-storage psycopg2-binary
+psycopg2-binary>=2.9.9
+psycopg[binary]>=3.2.3

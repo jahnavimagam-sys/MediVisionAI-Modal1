@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+.pytest_cache/
+*.db
+*.sqlite
+*.sqlite3
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+backend/.env
+*.pem
+*.key
+
+# Uploads (runtime artifacts)
+backend/uploads/xrays/*
+backend/uploads/gradcam/*
+backend/uploads/reports/*
+!backend/uploads/xrays/.gitkeep
+!backend/uploads/gradcam/.gitkeep
+!backend/uploads/reports/.gitkeep
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
